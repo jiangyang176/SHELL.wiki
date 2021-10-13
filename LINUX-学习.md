@@ -1,0 +1,1 @@
+[Linux基础命令](http://mp.weixin.qq.com/s?__biz=MzU0MDA3ODM3NA==&mid=2247484965&idx=1&sn=e5ec990d66b3aac7bacf603acc937b56&chksm=fb3ffe6ccc48777a8cbb11bea20ff89ed48fc77ccf50005b571f0d1c53c902b1b18aef8a3c50#rd)
